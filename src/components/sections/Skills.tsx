@@ -21,7 +21,7 @@ const Skills = () => {
   };
 
   return (
-    <section id="skills" className="py-24 px-6 relative overflow-hidden" style={{ background: "var(--bg)" }}>
+    <section id="skills" className="py-24 px-4 sm:px-6 relative overflow-hidden" style={{ background: "var(--bg)" }}>
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/2 left-0 w-[350px] h-[350px] rounded-full blur-[100px]" style={{ background: "var(--orb-2)", opacity: 0.5 }} />
         <div className="absolute top-1/4 right-0 w-[300px] h-[300px] rounded-full blur-[80px]" style={{ background: "var(--orb-3)", opacity: 0.4 }} />

@@ -121,12 +121,12 @@ const Navbar = () => {
             exit={{ opacity: 0, height: 0 }}
             style={{ background: "var(--bg)", borderBottom: `1px solid var(--border)` }}
           >
-            <ul className="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1">
+            <ul className="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1 items-center">
               {navLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.href} className="w-full max-w-xs">
                   <button
                     onClick={() => handleNavClick(link.href)}
-                    className="w-full text-left px-4 py-3 text-sm rounded-lg transition-colors"
+                    className="w-full text-center px-4 py-3 text-sm rounded-lg transition-colors"
                     style={{ color: "var(--text-secondary)" }}
                   >
                     {link.label}

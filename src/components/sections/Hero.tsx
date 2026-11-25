@@ -54,21 +54,20 @@ const Hero = () => {
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-20 w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
           <motion.div
             variants={container}
             initial="hidden"
             animate="show"
-            className="lg:col-span-7 flex flex-col justify-center text-center lg:text-left order-2 lg:order-1"
+            className="lg:col-span-7 flex flex-col justify-center items-center lg:items-start text-center lg:text-left order-2 lg:order-1"
           >
            
 
             <motion.h2
   variants={item}
- 
-className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight tracking-tight"
+  className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight tracking-tight w-full"
   style={{ color: "var(--text)" }}
 >
   {t("hero.greeting")} <br />
@@ -90,7 +89,7 @@ className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight trackin
 
             <motion.p
               variants={item}
-              className="text-lg sm:text-xl max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed"
+              className="text-base sm:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed px-2 sm:px-0"
               style={{ color: "var(--text-secondary)" }}
             >
               {t("hero.tagline")}
@@ -98,7 +97,7 @@ className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight trackin
 
             <motion.div
               variants={item}
-              className="flex flex-col sm:flex-row items-center gap-6 justify-center lg:justify-start"
+              className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 justify-center lg:justify-start w-full"
             >
               <button
                 onClick={() => document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })}
@@ -146,7 +145,7 @@ className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight trackin
 
             <motion.div
               variants={item}
-              className="mt-10 flex flex-wrap gap-3 justify-center lg:justify-start text-sm font-mono"
+              className="mt-8 flex flex-wrap gap-2 justify-center lg:justify-start text-sm font-mono"
               style={{ color: "var(--text-muted)" }}
             >
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-full border" style={{ borderColor: "var(--border)", background: "var(--surface)" }}>
@@ -167,9 +166,9 @@ className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight trackin
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
-            className="lg:col-span-5 order-1 lg:order-2 relative"
+            className="lg:col-span-5 order-1 lg:order-2 relative flex justify-center"
           >
-            <div className="relative w-full aspect-[4/5] max-w-sm mx-auto">
+            <div className="relative w-full aspect-[4/5] max-w-[260px] sm:max-w-xs mx-auto">
               <motion.div
                 animate={{ rotate: 360 }}
                 transition={{ duration: 12, repeat: Infinity, ease: "linear" }}

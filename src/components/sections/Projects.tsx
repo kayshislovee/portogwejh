@@ -9,7 +9,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="section-diagonal py-24 px-6"
+      className="section-diagonal py-24 px-4 sm:px-6"
       style={{ background: "var(--bg-secondary)" }}
     >
       <div className="absolute inset-0 overflow-hidden pointer-events-none">

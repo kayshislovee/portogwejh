@@ -14,30 +14,30 @@ const About = () => {
   ];
 
   const positions = [
-    "-top-4 -left-4 md:left-0",
-    "-bottom-4 -right-4 md:right-0",
-    "bottom-10 -left-8 md:-left-4",
+    "-top-4 left-0 md:-left-4",
+    "-bottom-4 right-0 md:-right-4",
+    "bottom-10 -left-2 md:-left-4",
   ];
 
   return (
-   <section id="about" className="section-dots py-24 px-6" style={{ background: "var(--bg-secondary)" }}>
+   <section id="about" className="section-dots py-24 px-4 sm:px-6 relative" style={{ background: "var(--bg-secondary)" }}>
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full blur-[100px]" style={{ background: "var(--orb-1)", opacity: 0.5 }} />
         <div className="absolute bottom-0 left-0 w-[300px] h-[300px] rounded-full blur-[80px]" style={{ background: "var(--orb-2)", opacity: 0.4 }} />
       </div>
 
       <div className="max-w-7xl mx-auto">
-        <div className="grid md:grid-cols-2 gap-16 items-center">
+        <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
 
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7 }}
-            className="relative flex items-center justify-center"
+            className="relative flex items-center justify-center min-h-[320px] md:min-h-[400px]"
           >
-            <div className="absolute w-72 h-72 rounded-full border" style={{ borderColor: "var(--border)" }} />
-            <div className="absolute w-96 h-96 rounded-full border" style={{ borderColor: "var(--border)" }} />
+            <div className="absolute w-56 md:w-72 h-56 md:h-72 rounded-full border" style={{ borderColor: "var(--border)" }} />
+            <div className="absolute w-72 md:w-96 h-72 md:h-96 rounded-full border" style={{ borderColor: "var(--border)" }} />
 
             <div
               className="relative w-60 h-60 rounded-full overflow-hidden border-2 shadow-xl z-10"
@@ -76,14 +76,15 @@ const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7, delay: 0.1 }}
+            className="text-center md:text-left"
           >
-            <h2 className="text-4xl font-bold mb-6" style={{ color: "var(--text)" }}>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-6" style={{ color: "var(--text)" }}>
               {t("about.title")}
             </h2>
             <p className="text-lg leading-relaxed mb-8" style={{ color: "var(--text-secondary)" }}>
               {t("about.body")}
             </p>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-2 justify-center md:justify-start">
               {["HTML", "CSS", "JavaScript", "Laravel", "PHP", "React", "TypeScript", "Tailwind CSS"].map((tech) => (
                 <span
                   key={tech}

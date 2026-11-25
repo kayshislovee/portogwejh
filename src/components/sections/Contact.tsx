@@ -15,7 +15,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="section-pattern py-24 px-6"
+      className="section-pattern py-24 px-4 sm:px-6"
       style={{ background: "var(--bg)" }}
     >
       <div className="absolute inset-0 overflow-hidden pointer-events-none">

@@ -49,12 +49,12 @@ const Footer = () => {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] rounded-full blur-[100px]" style={{ background: "var(--orb-1)", opacity: 0.3 }} />
       </div>
 
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
 
           {/* Brand */}
-          <div>
-            <div className="flex items-center gap-2 mb-3">
+          <div className="sm:col-span-2 lg:col-span-1 text-center sm:text-left">
+            <div className="flex items-center gap-2 mb-3 justify-center sm:justify-start">
               <span className="text-xs font-bold tracking-widest px-1.5 py-0.5 rounded" style={{ background: "var(--accent-soft)", color: "var(--text-muted)" }}>
                 {personalInfo.name.toUpperCase().slice(0, 2)}
               </span>
@@ -193,7 +193,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-6 flex flex-col md:flex-row items-center justify-between gap-3 relative" style={{ borderTop: "1px solid var(--border)" }}>
+        <div className="pt-6 flex flex-col items-center md:flex-row md:justify-between gap-3 relative text-center md:text-left" style={{ borderTop: "1px solid var(--border)" }}>
           <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 -translate-y-3">
             <div className="w-2 h-2 rounded-full" style={{ background: "var(--accent)", boxShadow: "0 0 8px var(--accent)" }} />
           </div>
