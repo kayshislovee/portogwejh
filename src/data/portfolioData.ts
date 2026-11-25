@@ -51,6 +51,16 @@ export const projects: Project[] = [
     
     featured: true,
   },
+  {
+    id: 6,
+    title: "The Paradox Room(MultiPlayer)",
+    description: "project.paradox_desc",
+    image: new URL("../assets/images/paradoxroom.png", import.meta.url).href,
+    techStack: ["React","Laravel","TypeScript","WebSocket","Vite","MySQL"],
+    githubUrl: "https://github.com/kayshislovee/The-Paradox-Room.git",
+    
+    featured: true,
+  },
   
   
 ];
@@ -60,6 +70,7 @@ export const skills: Skill[] = [
   { name: "TypeScript", icon: "TS", category: "Language" },
   { name: "JavaScript", icon: "JS", category: "Language" },
   { name: "PHP", icon: "PHP", category: "Language" },
+  { name: "CSS", icon: "CSS", category: "Language" },
 
   // Frameworks
   { name: "React", icon: "⚛", category: "Framework" },

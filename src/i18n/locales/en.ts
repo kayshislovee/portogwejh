@@ -42,6 +42,7 @@ export default {
     dpib_desc: "An informational website for the DPIB department. Provides information about study programs, activities, and latest news.",
     chess_desc: "A 1v1 chess game website. Players can compete against friends with a simple and responsive interface.",
     petverse_desc: "A 2D-based game. Players control animal characters, eat food, and avoid bombs to survive.",
+    paradox_desc: "A web-based point-and-click puzzle game where players must solve complex puzzles in each level within a time limit. The game supports both SinglePlayer and Multiplayer modes.",
   },
   contact: {
     label: "Contact",

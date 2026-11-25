@@ -42,6 +42,7 @@ body: "Halo! Saya Ilham Fathurohman, seorang Frontend Developer yang bersemangat
     dpib_desc: "Website informatif untuk jurusan DPIB. Menyediakan informasi tentang program studi, kegiatan, dan berita terbaru.",
     chess_desc: "Website permainan catur 1 lawan 1. Pemain dapat bermain melawan teman dengan antarmuka yang sederhana dan responsif.",
     petverse_desc: "Game berbasis 2D. Pemain dapat mengendalikan karakter hewan dan makan dan menghindari bom.",
+    paradox_desc: "Game Puzzle berbasis web point of click dengan tujuan memecahkan suatu puzzle kompleks yang berada di setiap level dengan patokan timer. Pemain dapat memainkan game ini secara SinglePlayer maupun Multiplayer.",
   },
   contact: {
     label: "Kontak",

@@ -84,7 +84,7 @@ const About = () => {
               {t("about.body")}
             </p>
             <div className="flex flex-wrap gap-2">
-              {["React", "TypeScript", "Tailwind CSS", "Node.js", "Figma"].map((tech) => (
+              {["HTML", "CSS", "JavaScript", "Laravel", "PHP", "React", "TypeScript", "Tailwind CSS"].map((tech) => (
                 <span
                   key={tech}
                   className="px-3 py-1.5 text-xs font-medium rounded-full border"

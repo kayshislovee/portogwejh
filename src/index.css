@@ -146,3 +146,55 @@ body {
 ::-webkit-scrollbar-track { background: var(--bg); }
 ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 9999px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+#hero,
+#about,
+#skills,
+#projects,
+#contact,
+footer {
+  background-color: color-mix(in srgb, var(--bg) 88%, transparent) !important;
+  backdrop-filter: blur(0px);
+}
+
+.dark #hero,
+.dark #about,
+.dark #skills,
+.dark #projects,
+.dark #contact,
+.dark footer {
+  background-color: color-mix(in srgb, var(--bg) 85%, transparent) !important;
+}
+/* Partikel tembus di semua section */
+#hero { background-color: color-mix(in srgb, var(--bg) 85%, transparent) !important; }
+#about { background-color: color-mix(in srgb, var(--bg-secondary) 85%, transparent) !important; }
+#skills { background-color: color-mix(in srgb, var(--bg) 85%, transparent) !important; }
+#projects { background-color: color-mix(in srgb, var(--bg-secondary) 85%, transparent) !important; }
+#contact { background-color: color-mix(in srgb, var(--bg) 85%, transparent) !important; }
+footer { background-color: color-mix(in srgb, var(--bg-secondary) 85%, transparent) !important; }
+
+#hero,
+#about,
+#skills,
+#projects,
+#contact,
+footer {
+  background-color: transparent !important;
+}
+
+:root {
+  --bg-alpha: rgba(255, 255, 255, 0.82);
+  --bg-secondary-alpha: rgba(248, 250, 255, 0.82);
+}
+
+.dark {
+  --bg-alpha: rgba(12, 12, 15, 0.82);
+  --bg-secondary-alpha: rgba(17, 17, 22, 0.82);
+}
+
+#hero { background-color: var(--bg-alpha) !important; }
+#about { background-color: var(--bg-secondary-alpha) !important; }
+#skills { background-color: var(--bg-alpha) !important; }
+#projects { background-color: var(--bg-secondary-alpha) !important; }
+#contact { background-color: var(--bg-alpha) !important; }
+footer { background-color: var(--bg-secondary-alpha) !important; }
