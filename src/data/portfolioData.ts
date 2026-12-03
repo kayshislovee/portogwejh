@@ -109,5 +109,6 @@ export const personalInfo = {
   tagline: "Saya suka membuat situs web yang tidak hanya keren dilihat, tapi juga enak dipakai dan cepat diakses",
  
   location: "Bali, Indonesia",
-  cvUrl: "/cv-kayshii.pdf",
+  cvUrl: new URL("../assets/documents/MochIlhamcvPKL.pdf", import.meta.url).href,
+  cvFileName: "MochIlhamcvPKL.pdf",
 };

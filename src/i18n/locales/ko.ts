@@ -6,6 +6,9 @@ export default {
     projects: "프로젝트",
     contact: "연락처",
   },
+  common: {
+    download_cv: "이력서 다운로드",
+  },
   hero: {
     badge: "구직 중",
     greeting: "안녕하세요, 저는",

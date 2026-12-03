@@ -6,6 +6,9 @@ export default {
     projects: "Projects",
     contact: "Contact",
   },
+  common: {
+    download_cv: "Download CV",
+  },
   hero: {
     badge: "Open to work",
     greeting: "Hi, I'm",

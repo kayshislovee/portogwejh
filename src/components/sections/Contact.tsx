@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Send } from "lucide-react";
+import { Github, Linkedin, Mail, Send, Download } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { socialLinks } from "../../data/portfolioData";
+import { personalInfo, socialLinks } from "../../data/portfolioData";
 
 const iconMap: Record<string, React.ReactNode> = {
   github: <Github size={20} />,
@@ -40,16 +40,39 @@ const Contact = () => {
             {t("contact.subtitle")}
           </p>
 
-          <a
-            href="mailto:ilham.offc1012@email.com"
-            className="inline-flex items-center gap-2 px-8 py-4 font-bold rounded-full transition-all duration-300 mb-12"
-            style={{ background: "var(--accent)", color: "#fff", boxShadow: `0 8px 24px var(--shadow)` }}
-            onMouseEnter={(e) => (e.currentTarget as HTMLElement).style.background = "var(--accent-hover)"}
-            onMouseLeave={(e) => (e.currentTarget as HTMLElement).style.background = "var(--accent)"}
-          >
-            <Send size={16} />
-            {t("contact.send")}
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+            <a
+              href="mailto:ilham.offc1012@email.com"
+              className="inline-flex items-center gap-2 px-8 py-4 font-bold rounded-full transition-all duration-300"
+              style={{ background: "var(--accent)", color: "#fff", boxShadow: `0 8px 24px var(--shadow)` }}
+              onMouseEnter={(e) => (e.currentTarget as HTMLElement).style.background = "var(--accent-hover)"}
+              onMouseLeave={(e) => (e.currentTarget as HTMLElement).style.background = "var(--accent)"}
+            >
+              <Send size={16} />
+              {t("contact.send")}
+            </a>
+
+            <a
+              href={personalInfo.cvUrl}
+              download={personalInfo.cvFileName}
+              aria-label={t("common.download_cv")}
+              className="inline-flex items-center gap-2 px-8 py-4 font-bold rounded-full border transition-all duration-300"
+              style={{ background: "var(--surface)", borderColor: "var(--border)", color: "var(--text)" }}
+              onMouseEnter={(e) => {
+                const el = e.currentTarget as HTMLElement;
+                el.style.borderColor = "var(--accent)";
+                el.style.color = "var(--accent)";
+              }}
+              onMouseLeave={(e) => {
+                const el = e.currentTarget as HTMLElement;
+                el.style.borderColor = "var(--border)";
+                el.style.color = "var(--text)";
+              }}
+            >
+              <Download size={16} style={{ color: "var(--accent)" }} />
+              {t("common.download_cv")}
+            </a>
+          </div>
 
           <div className="flex items-center gap-4 mb-8">
             <div className="flex-1 h-px" style={{ background: "var(--border)" }} />

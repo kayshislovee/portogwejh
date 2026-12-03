@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, MapPin, ChevronDown, ArrowRight, Sparkles } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, ChevronDown, ArrowRight, Sparkles, Download } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { socialLinks } from "../../data/portfolioData";
+import { personalInfo, socialLinks } from "../../data/portfolioData";
 import ProfileCard from "../ui/ProfileCard";
 
 const robloxImg = new URL("../../assets/images/gwejh.jpeg", import.meta.url).href;
@@ -97,7 +97,7 @@ const Hero = () => {
 
             <motion.div
               variants={item}
-              className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 justify-center lg:justify-start w-full"
+              className="flex flex-col sm:flex-row flex-wrap items-center gap-4 sm:gap-6 justify-center lg:justify-start w-full"
             >
               <button
                 onClick={() => document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })}
@@ -113,6 +113,31 @@ const Hero = () => {
                 {t("hero.cta")}
                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform duration-300" />
               </button>
+
+              <a
+                href={personalInfo.cvUrl}
+                download={personalInfo.cvFileName}
+                aria-label={t("common.download_cv")}
+                className="cursor-target group px-8 py-4 font-bold rounded-full flex items-center gap-2 border transition-all duration-300"
+                style={{
+                  background: "var(--surface)",
+                  borderColor: "var(--border)",
+                  color: "var(--text)",
+                }}
+                onMouseEnter={(e) => {
+                  const el = e.currentTarget as HTMLElement;
+                  el.style.borderColor = "var(--accent)";
+                  el.style.color = "var(--accent)";
+                }}
+                onMouseLeave={(e) => {
+                  const el = e.currentTarget as HTMLElement;
+                  el.style.borderColor = "var(--border)";
+                  el.style.color = "var(--text)";
+                }}
+              >
+                <Download size={18} className="group-hover:translate-y-0.5 transition-transform duration-300" style={{ color: "var(--accent)" }} />
+                {t("common.download_cv")}
+              </a>
 
               <div className="flex items-center gap-3">
                 {socialLinks.map((link) => (

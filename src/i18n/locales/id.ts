@@ -6,6 +6,9 @@ export default {
     projects: "Proyek",
     contact: "Kontak",
   },
+  common: {
+    download_cv: "Unduh CV",
+  },
   hero: {
     badge: "Terbuka untuk pekerjaan",
     greeting: "Perkenalkan Saya",
